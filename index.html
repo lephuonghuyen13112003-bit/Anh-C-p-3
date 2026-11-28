@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B1 Skills Lab – Ôn luyện 4 kỹ năng tiếng Anh THPT</title>
+  <meta name="description" content="Ôn luyện Nghe – Nói – Đọc – Viết tiếng Anh trình độ B1 cho học sinh THPT, có AI nhận xét bài làm bằng tiếng Việt.">
+  <meta name="theme-color" content="#1b1f3b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1f3b'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EB1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#app">Bỏ qua điều hướng</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#/" aria-label="B1 Skills Lab – Trang chủ">
+        <span class="logo">B1</span><span class="brand-text">Skills Lab</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Kỹ năng">
+        <a href="#/listening" data-nav="listening">Nghe</a>
+        <a href="#/speaking" data-nav="speaking">Nói</a>
+        <a href="#/reading" data-nav="reading">Đọc</a>
+        <a href="#/writing" data-nav="writing">Viết</a>
+      </nav>
+      <button class="btn btn-ghost" id="open-settings" type="button" aria-haspopup="dialog">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>Cài đặt AI</span><span class="dot" id="ai-dot" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>B1 Skills Lab</strong> · Ôn luyện tiếng Anh trình độ CEFR B1 cho học sinh THPT.</p>
+      <p class="muted">Tiến độ được lưu ngay trên trình duyệt của em. Nhận xét của AI chỉ mang tính tham khảo — hãy trao đổi thêm với thầy cô.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="settings" class="dialog" aria-labelledby="settings-title"></dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
